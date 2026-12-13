@@ -106,7 +106,7 @@ int main(void)
 		uint16_t arr=__HAL_TIM_GET_AUTORELOAD(&htim3);
 		uint16_t ccr=(arr+1)*duty;
 		__HAL_TIM_SET_COMPARE(&htim3,TIM_CHANNEL_2,ccr);
-    //测试
+    HAL_Delay(10);
   }
   /* USER CODE END 3 */
 }
