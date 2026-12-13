@@ -1,0 +1,7 @@
+/**/*.exe
+/**/MDK-ARM/*
+!/**/MDK-ARM/*.uvoptx
+!/**/MDK-ARM/*.uvprojx
+!/**/MDK-ARM/startup_*.s
+/**/.vscode
+/**/workplace.code-workplace

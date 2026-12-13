@@ -1,0 +1,16 @@
+# Keil MDK 编译输出目录
+**/Objects/
+**/Listings/
+# 编译产物后缀
+*.o
+*.lst
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.crf
+*.d
+*.dep
+# Keil 界面配置缓存
+*.uvguix.*
